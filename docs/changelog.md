@@ -17,6 +17,30 @@ The public changelog starts at **2.34.0**. Earlier releases are not listed here.
 
 <!-- Add new releases directly below this line, newest first, with the same headings. -->
 
+## 3.0.6 — 2026-12-01
+
+### Changed
+
+- **mooDesk pages load their stylesheet once.** Moodle already includes it in the theme's
+  stylesheet; the second copy was downloaded again on every screen and made the browser request
+  a font address that did not exist. Pages look the same as before.
+
+### Fixed
+
+- **The agent workload table of the dashboard and the tables of the knowledge base analytics are
+  framed once.** They showed a second border inside the panel's own border; they now sit in the
+  panel, as designed.
+- **The panel that inserts knowledge base articles into a reply keeps its height and spacing.**
+  It grew with the list of articles; it now scrolls inside its own limit again.
+
+### Upgrade notes {#upgrade-notes-3-0-6}
+
+- **Upgrading both plugins is recommended.** Each package can be upgraded on its own:
+  `local_moodeskpro` 3.0.6 still works with `local_moodesk` 3.0.3 or later, and `local_moodesk`
+  3.0.6 works with earlier versions of the add-on. The tables of the dashboard and of the
+  knowledge base analytics are framed once only when both plugins are on 3.0.6. A site on
+  Starter upgrades `local_moodesk` and needs nothing else.
+
 ## 3.0.5 — 2026-11-24
 
 ### Changed
