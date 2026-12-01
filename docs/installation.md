@@ -127,9 +127,8 @@ Installing **`local_moodeskpro`**:
 ## Verifying the installation
 
 1. **Site administration → Plugins → Plugins overview**, section *Local plugins*: **mooDesk**
-   is listed with its version (for this release, `3.0.4`) and the status *Up to date*. With
-   the add-on, **mooDesk Pro** is listed too, at `3.0.4`; it also works with **mooDesk**
-   `3.0.3`.
+   is listed with the version you installed and the status *Up to date*. With the add-on,
+   **mooDesk Pro** is listed too; it works with **mooDesk** `3.0.3` or later.
 2. **Site administration → Plugins → Local plugins** contains a **mooDesk** settings page and
    *Departments*. With the add-on it also contains **mooDesk Pro** and *License status*.
 3. Open `/local/moodesk/index.php` (**mooDesk → Tickets**). The ticket queue loads inside
