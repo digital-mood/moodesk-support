@@ -17,6 +17,35 @@ The public changelog starts at **2.34.0**. Earlier releases are not listed here.
 
 <!-- Add new releases directly below this line, newest first, with the same headings. -->
 
+## 3.0.7 — 2026-12-02
+
+### Added
+
+- **mooDesk speaks Spanish, French and Portuguese out of the box.** Both packages include those
+  translations next to English, so a site in one of those languages shows mooDesk in it with no
+  language pack to install. Regional variants that Moodle bases on them, such as Spanish
+  (Argentina) or French (Canada), use them too. Sites in Spanish (Mexico) or Portuguese (Brazil)
+  still show English, because Moodle does not base those languages on Spanish or Portuguese. A
+  language pack installed from Moodle's translation site (AMOS) takes precedence over these
+  translations, one string at a time.
+
+### Fixed
+
+- **Since 3.0.6: the SLA meter of the ticket detail keeps its own shape next to an older
+  add-on.** With `local_moodeskpro` 3.0.5 or earlier, the meter took a minimum width of 2 pixels
+  from the add-on's Reports page, so an SLA with no time used yet showed a thin sliver instead of
+  an empty track. 3.0.6 fixed this; its notes did not say so.
+- **Since 3.0.6: the SLA bar of the Reports page shows its own design.** On 3.0.5 it took the
+  square corners and slower animation of the ticket detail's meter instead of its rounded,
+  faster design. 3.0.6 fixed this; its notes did not say so. Pro and Enterprise.
+
+### Upgrade notes {#upgrade-notes-3-0-7}
+
+- **Upgrading both plugins is recommended.** Each package carries its own translations, so the
+  add-on's screens are translated once `local_moodeskpro` is on 3.0.7. `local_moodeskpro` 3.0.7
+  still works with `local_moodesk` 3.0.3 or later. The upgrade changes no table, field or
+  setting. A site on Starter upgrades `local_moodesk` and needs nothing else.
+
 ## 3.0.6 — 2026-12-01
 
 ### Changed

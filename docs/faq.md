@@ -33,9 +33,10 @@ supported again since 3.0.0). The detail, including what the CI matrix actually 
 [Installation → System requirements](./installation#system-requirements).
 
 **Which languages does it come in?**
-English. Both `local_moodesk` and `local_moodeskpro` include English only, as they have since
-3.0.0. Spanish, French and Portuguese are being prepared. Until they are available, a site in
-one of those languages shows mooDesk in English.
+English, Spanish, French and Portuguese. Since 3.0.7, both `local_moodesk` and
+`local_moodeskpro` include all four. Sites in Spanish (Mexico) or Portuguese (Brazil) show
+English; see [Installation → Two plugins](./installation#two-plugins) for which regional
+variants use the included translations.
 
 **Where do I download it?**
 Starter, `local_moodesk`, is listed free on the Moodle Marketplace; Pro and Enterprise are the
