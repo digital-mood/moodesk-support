@@ -29,6 +29,14 @@ A site that stays on Starter installs `local_moodesk` only. A Pro or Enterprise 
 `local_moodesk` first, then `local_moodeskpro`, and pastes its licence key in the add-on. Which
 feature belongs to which edition is listed under [Features → Editions at a glance](./features#editions-at-a-glance).
 
+Since 3.0.7, both packages include **English, Spanish (`es`), French (`fr`) and Portuguese
+(`pt`)**. A site in one of those languages shows mooDesk in it with no language pack to install,
+and so do regional variants whose Moodle language pack is based on one of them, such as Spanish
+(Argentina) or French (Canada). Sites in Spanish (Mexico) (`es_mx`) or Portuguese (Brazil)
+(`pt_br`) show English, because those Moodle language packs are not based on `es` or `pt`. A
+language pack installed from Moodle's translation site (AMOS) takes precedence over the included
+translations, one string at a time.
+
 ## System requirements
 
 | Requirement | Minimum | Notes |
