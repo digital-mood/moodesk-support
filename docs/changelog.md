@@ -17,6 +17,33 @@ The public changelog starts at **2.34.0**. Earlier releases are not listed here.
 
 <!-- Add new releases directly below this line, newest first, with the same headings. -->
 
+## 3.1.1 — RELEASE-DATE
+
+### Changed
+
+- **A refreshed look for every mooDesk screen.** One primary blue for buttons, links, active tabs
+  and focused fields; new colours for statuses, priorities, the SLA meter and the Dashboard
+  charts, with every text pairing meeting WCAG AA contrast. Buttons and fields have rounded
+  corners and keep them when pressed, and status, priority and other labels are round, lighter
+  and show a coloured dot. Fields and filters share two heights, 40 px and 32 px.
+- **mooDesk now uses the Inter typeface.** It ships inside the plugin under the SIL Open Font
+  License and is served by your own site, so no request leaves it; a theme can replace it. Body
+  text is 14 px, the ticket conversation and Knowledge base articles stay at 15 px, and page and
+  section titles have one style each.
+- **mooDesk Pro follows the same look.** A verified sender on an emailed ticket shows a soft
+  green label (a failed verification keeps its solid red one), and the Reports section titles use
+  the new section style.
+
+### Fixed
+
+- **mooDesk Pro: webhooks send the documented User-Agent, `moodesk-helpdesk/1.x (+webhooks)`.**
+  Before, deliveries carried Moodle's default User-Agent with your site address, so a receiver
+  filtering on the documented value never matched.
+- **mooDesk Pro: the help text of the email deduplication window describes how it works.** Only a
+  second copy of the email that opened a ticket (same sender, subject and body) is skipped;
+  replies never are, and 0 or an empty value mean the default of 300 seconds. Nothing changes in
+  behaviour.
+
 ## 3.1.0 — 2026-12-06
 
 ### Added
