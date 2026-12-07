@@ -99,7 +99,10 @@ department, category, assignee, SLA state (*breached only* / *warning only*), cr
 updated date ranges, and a free-text search. On Pro a **team** filter is added. Active filters
 show as chips that can be removed one by one.
 
-- **Sort by SLA urgency** puts the tickets closest to breaching first.
+- **Sort by SLA urgency** orders the whole list, not each page: tickets in breach first, then
+  those in warning, then the other active tickets, the newest first within each group. Resolved
+  and closed tickets come after every active ticket: the SLA no longer runs on them, so they
+  have no urgency to rank.
 - **Saved views** — any combination of filters can be saved under a name and reopened from
   the *Saved views* menu. Views are personal: each agent keeps their own, and can delete them.
 - **Quick actions** — hovering a row offers **Assign to me** (on unassigned tickets) and a
@@ -143,6 +146,13 @@ article link** into the reply.
 | Customer satisfaction <Badge type="tip" text="Pro" /> | The rating and comment once the requester has answered |
 | Merge <Badge type="warning" text="Enterprise" /> | Link a duplicate into this ticket — see [Merging duplicates](#merging-duplicates) |
 | Create article <Badge type="tip" text="Pro" /> | Start a knowledge base draft pre-filled from this ticket |
+
+**Menu custom fields** <Badge type="tip" text="Pro" /> take one of their options, or nothing.
+A value that is not one of them is refused, on the ticket page and in the panel, with a message
+that names the value and the field, and nothing of that save is written. A value stored before
+3.1.0, or left behind by an option that was renamed, is kept: the menu shows it as its own
+choice, selected, with a note, and saving the other fields leaves it as it is. Choosing an
+option or the empty entry replaces it.
 
 **Audit trail.** Every change — creation, status, priority, assignment, category,
 department, team, replies, merges — is recorded with who did it and when. In 3.0.4 the

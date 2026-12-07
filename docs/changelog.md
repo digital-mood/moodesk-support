@@ -17,6 +17,67 @@ The public changelog starts at **2.34.0**. Earlier releases are not listed here.
 
 <!-- Add new releases directly below this line, newest first, with the same headings. -->
 
+## 3.1.0 — 2026-12-06
+
+### Added
+
+- **System health tells you when mooDesk Pro needs updating.** If an older mooDesk Pro has used,
+  in the last 30 days, the way of saving that mooDesk 3.2.0 removes (the team, custom fields and
+  undo of a merge in the ticket panel), the page opens with a notice that gives the date of the
+  last use and asks you to update mooDesk Pro to 3.1.0 or later. It is not an incident: it sends
+  no alert and does not change the overall state. It goes away 30 days after the last use.
+
+### Changed
+
+- **Sorting the ticket list by SLA urgency puts resolved and closed tickets last.** They come
+  after every active ticket. Before, they were mixed by date with the active tickets. The SLA no
+  longer runs on them, so they have no urgency to rank.
+- **The actions of the ticket page and drawer save through Moodle's web services.** Status,
+  priority, assignee, department and category, replies and internal notes sent from the drawer,
+  saved views and composer attachments look and work as before; mooDesk Pro 3.1.0 does the same
+  for team, custom fields and undo of a merge. These functions serve mooDesk's own pages only:
+  they are not part of the REST API and refuse a web service token. With an expired session, the
+  browser now goes to the login page. Files attached to a reply are saved before its
+  notifications, so the email to the requester and the rules and webhooks of mooDesk Pro see
+  them.
+
+### Fixed
+
+- **Sorting by SLA urgency orders the whole ticket list, not each page.** A ticket in breach on
+  page 3 now opens page 1. Tickets in breach come first, then those in warning, then the other
+  active tickets, the newest first within each group.
+- **A reply or an internal note sent once is saved once.** When the answer to a send got lost on
+  the way back (a proxy timeout, another plugin breaking the response) or Send was clicked twice,
+  the reply could be saved twice, and a public reply reached the requester twice. A repeated send
+  of the same reply is now recognised and saved and notified only once.
+- **mooDesk Pro: a menu custom field takes one of its options, or nothing.** A value that is not
+  one of them is refused, on the ticket page and in the panel, with a message that names the
+  value and the field, and nothing of that save is written. Before, such a value could be stored
+  and was then lost at the next save of the panel. A value stored before this release, or left
+  behind by an option that was renamed, is kept: the menu shows it as its own choice, selected,
+  with a note, and saving the other fields leaves it as it is. Choosing an option or the empty
+  entry replaces it.
+
+### Security
+
+- **Unexpected errors in ticket actions no longer show technical detail to the user.** The user
+  gets the same generic message as for any other unexpected failure, and the detail is recorded
+  in System health for administrators. Messages meant for the user, such as a missing permission
+  or an invalid value, are shown as before. Upgrading is recommended.
+
+### Upgrade notes {#upgrade-notes-3-1-0}
+
+- **mooDesk Pro 3.1.0 requires mooDesk 3.1.0: upgrade mooDesk first**, then mooDesk Pro. Moodle
+  does not install mooDesk Pro 3.1.0 on an older mooDesk. A site on Starter upgrades mooDesk and
+  needs nothing else.
+- **mooDesk 3.1.0 works with mooDesk Pro 3.0.x.** Everything keeps working, and System health
+  shows the notice above while mooDesk Pro has not been updated. mooDesk 3.2.0 removes the old
+  path: from then on, the team, custom fields and undo of a merge of an older mooDesk Pro reload
+  the page instead of saving in the panel.
+- **Run the Moodle upgrade after installing the new version.** It registers the new functions; no
+  table, field or setting needs any change from you. A ticket page left open in a browser across
+  the upgrade still saves; reload it to get the new behaviour.
+
 ## 3.0.7 — 2026-12-02
 
 ### Added
