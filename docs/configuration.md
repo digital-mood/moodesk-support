@@ -210,7 +210,7 @@ These settings follow at the end of the *Inbound sender authentication* section:
 |---|---|---|---|
 | Refused mail retention (days) | `email_audit_retention_days` | Days the identifying details of a refused inbound mail are kept | 90 |
 | Ticket correspondence retention (days) | `email_correspondence_retention_days` | Days the record linking an accepted mail to its ticket or reply is kept | 365 |
-| Deduplication window (seconds) | `email_dedup_window` | Within this window, a second copy of the email that opened a ticket (same sender, subject and body) is skipped; the ticket gets an internal note and *System Health* counts it under *Duplicate emails*. Replies are never skipped this way | 300 |
+| Deduplication window (seconds) | `email_dedup_window` | Within this window, a second copy of the email that opened a ticket (same sender, subject and body) is skipped; the ticket gets an internal note and *System Health* counts it under *Duplicate emails*. Replies are never skipped this way. 0 or an empty value mean the default, 300 | 300 |
 | Merge ordering | `merge_temporal_policy` | Which ticket a merge may close: *Only the older ticket can be merged away* or *Either ticket can be merged away*. <Badge type="warning" text="Enterprise" /> | older |
 
 ### License
