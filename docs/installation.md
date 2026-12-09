@@ -258,10 +258,10 @@ base), so upgrade them together.
   Moodle does not install it on an older mooDesk. A site on Starter upgrades mooDesk and needs
   nothing else.
 - **mooDesk 3.1.0 works with mooDesk Pro 3.0.x.** Everything keeps working, and while mooDesk Pro has
-  not been updated, System health shows a notice asking for it — see [Troubleshooting](./troubleshooting#installation-and-upgrade). mooDesk 3.2.0 removes
-  the old path: from then on, the team, custom fields and undo of a merge of an older mooDesk Pro
-  reload the page instead of saving in the panel. Details in the
-  [3.1.0 upgrade notes](./changelog#upgrade-notes-3-1-0).
+  not been updated, System health shows a notice asking for it — see [Troubleshooting](./troubleshooting#installation-and-upgrade).
+- **mooDesk 3.2.0 removes the old path.** With mooDesk Pro older than 3.1.0, the team, custom
+  fields and undo of a merge reload the page instead of saving in the panel. mooDesk Pro 3.1.0 or
+  later is recommended. Details in the [3.2.0 upgrade notes](./changelog#upgrade-notes-3-2-0).
 - Read the [changelog](./changelog) for every version between yours and the new one. It names
   every change in behaviour and any step you need to take.
 - **From 2.x to 3.0.0:** follow [Upgrading to 3.0.0](./upgrading-to-3-0-0).
