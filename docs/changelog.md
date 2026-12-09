@@ -17,6 +17,27 @@ The public changelog starts at **2.34.0**. Earlier releases are not listed here.
 
 <!-- Add new releases directly below this line, newest first, with the same headings. -->
 
+## 3.2.0 — 2026-12-09
+
+### Changed
+
+- **The ticket panel no longer uses its old compatibility endpoint.** As announced in 3.1.0,
+  mooDesk 3.2.0 removes it: every action of the ticket panel already goes through Moodle's web
+  service layer.
+- **mooDesk Pro older than 3.1.0 keeps working, with a page reload.** Setting a team, saving custom
+  fields and undoing a merge from the ticket panel are saved through the ticket's page, which then
+  reloads. System health says when this happens, for 30 days after the last time. Update mooDesk
+  Pro to 3.1.0 or later to keep those actions in the panel.
+
+### Upgrade notes {#upgrade-notes-3-2-0}
+
+- **mooDesk Pro 3.1.0 or later is recommended with mooDesk 3.2.0.** An older mooDesk Pro keeps
+  working, with the page reloads described above. mooDesk Pro 3.2.0 still installs on mooDesk
+  3.1.0, so the two can be upgraded in either order.
+- **Run the Moodle upgrade after installing the new version.** It only records the new version: no
+  table, field or setting changes. The date in the System health notice is kept across the
+  upgrade.
+
 ## 3.1.1 — 2026-12-07
 
 ### Changed

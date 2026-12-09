@@ -94,7 +94,7 @@ cause is documented elsewhere, the link is the fix.
 | After an upgrade, a page is blank or styled wrongly | Cached templates or JavaScript | Reproduce in a private window | *Site administration → Development → Purge all caches* |
 | Moodle refuses to install `local_moodeskpro` | `local_moodesk` is missing or older than the add-on: the add-on requires `local_moodesk` at the same version or later | *Plugins check* names the missing dependency | Install or upgrade `local_moodesk` first — [Installation → Installing](./installation#installing) |
 | After upgrading `local_moodesk` to 3.0.2 or later, System Health has no *Webhooks* or *Email ingestion* card and no alert about refused inbound mail arrives | `local_moodeskpro` is still on an earlier version: until it reaches the base's version, those cards and alerts are off. Refused mail is still refused and failures are still recorded | *Plugins overview* shows *mooDesk Pro* at an earlier version than *mooDesk* | Upgrade the add-on to the same version. Incidents and alert settings are kept and show again — [3.0.2 upgrade notes](./changelog#upgrade-notes-3-0-2) |
-| System Health opens with a notice that mooDesk Pro needs updating, with a date | An older mooDesk Pro has used, in the last 30 days, the way of saving that mooDesk 3.2.0 removes (the team, custom fields and undo of a merge in the ticket panel). It is not an incident: it sends no alert and does not change the overall state | *Plugins overview* shows *mooDesk Pro* older than 3.1.0 | Upgrade mooDesk Pro to 3.1.0 or later. Everything keeps working meanwhile; the notice goes away 30 days after the date it gives — [3.1.0 upgrade notes](./changelog#upgrade-notes-3-1-0) |
+| System Health opens with a notice that mooDesk Pro needs updating, with a date | An older mooDesk Pro has sent, in the last 30 days, a ticket panel action (team, custom fields, undo of a merge) in the format of plugins released before mooDesk 3.1.0. From mooDesk 3.2.0 each such action still works but reloads the page. It is not an incident: it sends no alert and does not change the overall state | *Plugins overview* shows *mooDesk Pro* older than 3.1.0 | Upgrade mooDesk Pro to 3.1.0 or later to keep those actions in the panel; the notice goes away 30 days after the date it gives — [3.2.0 upgrade notes](./changelog#upgrade-notes-3-2-0) |
 | After upgrading to 3.0.0 the Pro or Enterprise features are gone | The add-on `local_moodeskpro` is not installed, or its licence key was not entered again | *Plugins overview*; *mooDesk → License* | Install the add-on and paste the key under **mooDesk Pro → License** — [Upgrading to 3.0.0](./upgrading-to-3-0-0) |
 | After upgrading to 3.0.0, teams, custom fields, automation rules, webhooks or survey responses are empty | Expected: they are not migrated to the add-on | — | Set them up again — [Upgrading to 3.0.0 → What starts empty](./upgrading-to-3-0-0#what-starts-empty) |
 | A bookmark to a Pro or Enterprise page answers *not found* after upgrading to 3.0.0 | Those pages moved from `/local/moodesk/` to `/local/moodeskpro/` | The address | Use the new address, or open the page from mooDesk's sidebar |
@@ -235,8 +235,8 @@ without a token issued from mooDesk's **API tokens** page is refused with
 
 An action in mooDesk's interface that fails unexpectedly shows a **generic message** in the
 browser and records the detail — class, file and line — as an incident on System Health under
-*Interface* (`ajax.<action>.unexpected`, or `external.<function>.unexpected` for the ticket
-actions that save through Moodle's web services since 3.1.0). This is deliberate: a database
+*Interface* (`external.<function>.unexpected`; up to 3.1.x, `ajax.<action>.unexpected` for the
+actions that did not yet save through Moodle's web services). This is deliberate: a database
 error or a library exception can quote SQL, paths or hostnames, and those belong to the
 operator, not to the page. Since 3.1.0, unexpected errors in ticket actions show no technical
 detail to the user. If a user reports "an unexpected error", open System Health before asking
@@ -323,7 +323,7 @@ poll, and the poll moves past it.
 
 | Code | Severity | Meaning | Retried |
 |---|---|---|---|
-| `ajax.<action>.unexpected` | error | An interface action failed with something other than a rule refusal; the user saw a generic message, the detail is here | No |
+| `ajax.<action>.unexpected` | error | Up to 3.1.x: an interface action failed with something other than a rule refusal; the user saw a generic message, the detail is here. 3.2.0 no longer records it; older incidents stay in the history | No |
 | `external.<function>.unexpected` | error | The same, for a ticket action that saves through Moodle's web services (3.1.0 and later) | No |
 
 ## Before you report a bug
