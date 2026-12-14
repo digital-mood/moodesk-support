@@ -17,7 +17,7 @@ The public changelog starts at **2.34.0**. Earlier releases are not listed here.
 
 <!-- Add new releases directly below this line, newest first, with the same headings. -->
 
-## 3.3.0 — RELEASE-DATE
+## 3.3.0 — 2026-12-14
 
 ### Added
 
