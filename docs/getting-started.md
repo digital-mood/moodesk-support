@@ -28,7 +28,7 @@ Moodle HQ. Moodle® is a registered trademark of Moodle Pty Ltd.
 
 | Requirement | Detail |
 |---|---|
-| Moodle | 4.5 LTS to 5.2. Moodle 4.1–4.4 are end-of-life and not supported. |
+| Moodle | 4.5 LTS to 5.3 LTS. Moodle 4.1–4.4 are end-of-life and not supported. |
 | Access | A site administrator account. |
 | Outgoing mail | Configured and working in Moodle — mooDesk sends its notifications through Moodle's messaging. |
 | Cron | Moodle cron running. SLA checks, auto-close, mail ingestion and every other background job depend on it. |

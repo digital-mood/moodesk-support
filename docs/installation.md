@@ -41,9 +41,9 @@ translations, one string at a time.
 
 | Requirement | Minimum | Notes |
 |---|---|---|
-| Moodle | **4.5 LTS** (`2024100700`) | Moodle 4.1–4.4 are end-of-life and not supported. Verified on 4.5, 5.0, 5.1 and 5.2. Connecting a **Microsoft 365** mailbox for email ingestion (Pro) needs **Moodle 4.5.5, 5.0.1 or later**. mooDesk detects an older version and says so on the settings page. |
-| PHP | **8.1** (declared minimum) | Tested on **PHP 8.1, 8.2, 8.3 and 8.4**. These minimums are Moodle 4.5's own: Moodle 5.0 needs PHP 8.2, MariaDB 10.11 and PostgreSQL 14, and Moodle 5.2 needs PHP 8.3 and PostgreSQL 16, so your real minimum is the higher of the two. |
-| Database | MariaDB 10.6.7+, MySQL 8.4, PostgreSQL 13+ | Every release is tested on **MariaDB, MySQL and PostgreSQL**: MariaDB 10.11, MySQL 8.4 and PostgreSQL 16, and the minimums MariaDB 10.6.7 and PostgreSQL 13. MySQL is supported again since 3.0.0, on 8.4, the version Moodle 5.x requires. |
+| Moodle | **4.5 LTS** (`2024100700`) | Moodle 4.1–4.4 are end-of-life and not supported. Verified on 4.5 LTS, 5.1, 5.2 and 5.3 LTS. Connecting a **Microsoft 365** mailbox for email ingestion (Pro) needs **Moodle 4.5.5, 5.0.1 or later**. mooDesk detects an older version and says so on the settings page. |
+| PHP | **8.1** (declared minimum) | Tested on **PHP 8.1, 8.2, 8.3 and 8.4**. These minimums are Moodle 4.5's own: Moodle 5.0 needs PHP 8.2, MariaDB 10.11 and PostgreSQL 14, Moodle 5.2 needs PHP 8.3 and PostgreSQL 16, and Moodle 5.3 needs PHP 8.3, PostgreSQL 17 and MariaDB 11.4, so your real minimum is the higher of the two. |
+| Database | MariaDB 10.6.7+, MySQL 8.4, PostgreSQL 13+ | Every release is tested on **MariaDB, MySQL and PostgreSQL**: MariaDB 10.11 and 11.4, MySQL 8.4 and PostgreSQL 16 and 17, and the minimums MariaDB 10.6.7 and PostgreSQL 13. MySQL is supported again since 3.0.0, on 8.4, the version Moodle 5.x requires. |
 | PHP extensions | None beyond Moodle's | The PHP `imap` extension is **not** required: email ingestion has its own IMAP client. |
 | Outgoing mail | Configured in Moodle | Ticket notifications, SLA alerts and operator alerts are sent through Moodle's messaging. |
 | Cron | Running | Every background job (SLA checks, auto-close, mail ingestion, webhooks, retention) is a Moodle scheduled task. |

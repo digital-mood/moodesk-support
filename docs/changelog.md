@@ -17,6 +17,20 @@ The public changelog starts at **2.34.0**. Earlier releases are not listed here.
 
 <!-- Add new releases directly below this line, newest first, with the same headings. -->
 
+## 3.3.0 — RELEASE-DATE
+
+### Added
+
+- **Moodle 5.3 LTS support.** mooDesk and mooDesk Pro are tested and supported on Moodle 4.5 LTS
+  to 5.3 LTS. Moodle 5.3 has its own server requirements: PHP 8.3 or later, PostgreSQL 17,
+  MariaDB 11.4 or MySQL 8.4.
+
+### Changed
+
+- **mooDesk pages stay light when dark mode is on.** Moodle 5.3 adds an experimental dark mode to
+  the Boost theme. mooDesk keeps its light look while it is on; a dark look for mooDesk is planned
+  for a later version.
+
 ## 3.2.0 — 2026-12-09
 
 ### Changed

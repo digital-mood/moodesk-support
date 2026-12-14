@@ -28,7 +28,7 @@ No. mooDesk is an independent third-party plugin and is not affiliated with or e
 Moodle HQ. Moodle® is a registered trademark of Moodle Pty Ltd.
 
 **Which Moodle versions does it support?**
-Moodle **4.5 LTS to 5.2**, on PHP 8.1 to 8.4, with MariaDB, MySQL 8.4 or PostgreSQL (MySQL is
+Moodle **4.5 LTS to 5.3 LTS**, on PHP 8.1 to 8.4, with MariaDB, MySQL 8.4 or PostgreSQL (MySQL is
 supported again since 3.0.0). The detail, including what the CI matrix actually covers, is in
 [Installation → System requirements](./installation#system-requirements).
 
