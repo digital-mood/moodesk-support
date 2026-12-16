@@ -284,6 +284,35 @@ The two knowledge base analytics retention settings follow at the end of this se
 | Knowledge base analytics retention (days) | `kb_analytics_retention_days` | Days anonymous knowledge base events (reads, suggestions shown and opened, links shared) are kept. 30–1095. | 365 |
 | Knowledge base search analytics retention (days) | `kb_search_analytics_retention_days` | Days knowledge base **search** events are kept — shorter because a person typed the words. 30–365. | 90 |
 
+### Knowledge base machine translation (DeepL) <Badge type="tip" text="Pro" />
+
+New in 3.4.0. DeepL drafts the translations of knowledge base articles; each one is saved as a
+**draft** for a person to review, edit and publish, or discard. Nothing is sent to DeepL until a
+key is set.
+
+| Setting | Key | What it does | Default |
+|---|---|---|---|
+| DeepL API key | `deepl_apikey` | The key from your own DeepL API account. A DeepL API Free key (it ends in `:fx`) goes to DeepL's Free service, any other key to DeepL API Pro. Empty turns the feature off. | — |
+| Translate into | `deepl_targetlangs` | Target languages, chosen from the language packs installed on the site | — |
+| When to translate | `deepl_mode` | *Only when someone asks* (the *Translate now* button) or *Automatically, when an article is saved* | Only when someone asks |
+| Monthly character cap | `deepl_monthly_cap` | Most characters sent to DeepL in a calendar month. 500,000 is the DeepL API Free allowance; 0 means no cap. | 500000 |
+
+How it behaves:
+
+- An article is **never translated into a language it already has**, and a translation is never
+  used as a source.
+- A translation a person has edited is theirs: DeepL never overwrites it. When the original
+  changes, machine drafts are refreshed and published or edited translations are marked *Out of
+  date* for an editor to review.
+- When DeepL is busy or down, or the cap is reached, the scheduled task *Retry knowledge base
+  machine translations* tries again every 30 minutes (cap failures wait for the next month).
+- The server needs outbound HTTPS to `api-free.deepl.com` or `api.deepl.com`.
+
+**Privacy.** Article titles and bodies are sent to DeepL with your key; no user records are
+sent, but an article's text can name people. The add-on's privacy declaration lists DeepL as an
+external location. How long DeepL keeps the text depends on your DeepL plan: check DeepL's own
+terms before you enable it.
+
 ### Webhooks <Badge type="warning" text="Enterprise" />
 
 Webhooks themselves are created under **mooDesk → Webhooks** (`/local/moodeskpro/webhooks.php`); see

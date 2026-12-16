@@ -350,6 +350,12 @@ ticket ([For requesters](#for-requesters)).
 - **Agent tools** — insert an article into a reply, start a draft from a ticket.
 - **Translations** — one article in several languages, shown to each reader in their Moodle
   language with a fallback notice when their language is missing.
+- **Machine translation (DeepL)** — new in 3.4.0. DeepL drafts the missing languages, with your
+  own DeepL API key, on demand or every time an article is saved. Each translation is a draft:
+  the article editor shows the state of every language with *Translate now*, and on a
+  translation, *Publish translation* or *Discard*. Readers see a *Machine translation* label until
+  a person edits it. See
+  [Configuration → Knowledge base machine translation](./configuration#knowledge-base-machine-translation-deepl).
 - **Feedback** — *Was this article helpful?* on every published article.
 - **Analytics** — *mooDesk → Articles → Analytics*: views, helpful rate, searches with no
   results, and how often suggested articles were offered and opened, by language. Events are
