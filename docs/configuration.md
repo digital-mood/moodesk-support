@@ -292,7 +292,7 @@ key is set.
 
 | Setting | Key | What it does | Default |
 |---|---|---|---|
-| DeepL API key | `deepl_apikey` | The key from your own DeepL API account. A DeepL API Free key (it ends in `:fx`) goes to DeepL's Free service, any other key to DeepL API Pro. Empty turns the feature off. | — |
+| DeepL API key | `deepl_apikey` | The key from your own DeepL API account (DeepL API Pro recommended, see *Privacy* below). A DeepL API Free key (it ends in `:fx`) goes to DeepL's Free service, any other key to DeepL API Pro. Empty turns the feature off. | — |
 | Translate into | `deepl_targetlangs` | Target languages, chosen from the language packs installed on the site | — |
 | When to translate | `deepl_mode` | *Only when someone asks* (the *Translate now* button) or *Automatically, when an article is saved* | Only when someone asks |
 | Monthly character cap | `deepl_monthly_cap` | Most characters sent to DeepL in a calendar month. 500,000 is the DeepL API Free allowance; 0 means no cap. | 500000 |
@@ -310,8 +310,9 @@ How it behaves:
 
 **Privacy.** Article titles and bodies are sent to DeepL with your key; no user records are
 sent, but an article's text can name people. The add-on's privacy declaration lists DeepL as an
-external location. How long DeepL keeps the text depends on your DeepL plan: check DeepL's own
-terms before you enable it.
+external location. **Use DeepL API Pro**: DeepL deletes the texts right after translating them
+([DeepL API plans](https://support.deepl.com/hc/en-us/articles/360021200939-DeepL-API-Free)).
+A DeepL API Free key also works, but DeepL API Free does not give that guarantee.
 
 ### Webhooks <Badge type="warning" text="Enterprise" />
 
