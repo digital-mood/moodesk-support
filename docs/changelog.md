@@ -17,6 +17,47 @@ The public changelog starts at **2.34.0**. Earlier releases are not listed here.
 
 <!-- Add new releases directly below this line, newest first, with the same headings. -->
 
+## 3.4.0 — 2026-12-17
+
+### Added
+
+- **Knowledge base machine translation with DeepL** <Badge type="tip" text="Pro" />. DeepL drafts
+  the missing languages of an article, with your own DeepL API key, either when someone clicks
+  *Translate now* in the article editor or every time an article is saved. Each translation is
+  saved as a draft for a person to review, edit and publish, or discard; DeepL never overwrites a
+  translation a person has edited, and never translates into a language the article already has.
+  When the original changes, machine drafts are refreshed and published translations are marked
+  out of date. Readers see a *Machine translation* label, with a link to the original, until a
+  person edits the translation. It is **off until an administrator sets a DeepL API key** under
+  *Knowledge base machine translation (DeepL)* in the mooDesk Pro settings, where you also choose
+  the target languages, when to translate and a monthly character cap (500,000 by default).
+  Article titles and bodies are sent to DeepL, never user records; we recommend DeepL API Pro,
+  which deletes the texts right after translating them.
+
+### Changed
+
+- **Dark mode.** On Moodle 5.3 with the Boost theme's colour modes on, mooDesk now follows the
+  colour mode each user picks: every screen, drawer, dialog and notification switches to a dark
+  palette that meets WCAG AA contrast. 3.3.0 kept mooDesk light inside a dark Moodle; that is no
+  longer the case. On Moodle 4.5, or with colour modes off, nothing changes.
+- **A calendar for date fields that matches mooDesk.** Date fields (ticket list date range,
+  reports, knowledge base analytics, agent supervision and date custom fields) open a calendar
+  drawn like mooDesk's own menus, in light and dark mode, instead of the browser's picker. You can
+  still type a date, and the calendar works from the keyboard.
+- **A cleaner layout across the app.** The sidebar is grouped into Support, Knowledge, Manage and
+  System. Create buttons show their label ("New ticket", "Add agent") on wider screens. Every page
+  starts at the same distance from the sidebar. Forms are a single column of cards with Cancel and
+  the main action in a footer that stays in view. Cards are flat, with a border instead of a
+  shadow. Administration lists have taller rows with their actions as visible icon buttons, and
+  the Agents list keeps its filters and count inside the list.
+
+### Fixed
+
+- **Names containing `&` showed as `&amp;`.** Category, department, team and custom field
+  names, and ticket subjects, that contained `&` were shown as `&amp;` in the ticket list,
+  ticket details, member pages, agent details, merge screens, satisfaction comments and the
+  email health page. They now show as typed.
+
 ## 3.3.0 — 2026-12-14
 
 ### Added
