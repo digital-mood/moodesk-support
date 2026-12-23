@@ -126,11 +126,18 @@ Opening a row shows the ticket in a side drawer without leaving the list.
 
 The ticket page is the conversation plus a sidebar.
 
-**The thread.** Public replies and internal notes, in order. The composer has a toggle:
-**Reply** goes to the requester and counts as the first response for the SLA; **Internal
-note** is visible to agents only and notifies nobody. Attachments can be added to either when
-the site allows them. On Pro, the composer can search the knowledge base and **insert an
-article link** into the reply.
+**The thread.** Public replies and internal notes, in order; internal notes have a yellow
+background. The reply box sits under the conversation and stays at the bottom of the window, with
+two tabs: **Public Reply** goes to the requester and counts as the first response for the SLA;
+**Internal Note** is visible to agents only and notifies nobody. Attachments can be added to
+either when the site allows them. On Pro, the reply box can search the knowledge base and
+**insert an article link** into the reply. Agents who can manage the ticket also get **Send and
+set Pending**, which sends the public reply and sets the ticket to *Pending* in one click when
+its current status allows it.
+
+**The header.** The link back to the list, the subject, and one line with the status, priority,
+ticket number, requester and opening date. Its **More** menu gathers occasional actions, such as
+*Merge into another ticket…* <Badge type="warning" text="Enterprise" />.
 
 **The sidebar.** Everything about the ticket that is not a message:
 
@@ -139,12 +146,11 @@ article link** into the reply.
 | Status | Only the transitions allowed from the current status are offered — see [Ticket lifecycle](#ticket-lifecycle) |
 | Priority | *Low*, *Normal*, *High*, *Urgent*; new tickets are *Normal* |
 | Assignee | Members of the ticket's department, or any agent when it has none |
-| Department, Category | Re-route or re-classify |
+| Department, Category | In the *Details* card: *Edit* to re-route or re-classify |
 | Team <Badge type="tip" text="Pro" /> | Hand the ticket to a team as well as a person |
 | Custom fields <Badge type="tip" text="Pro" /> | The site's own questions, including *Agents only* ones the requester never sees |
 | SLA | Each target, the time used, the time left or the overrun — see [SLA on the ticket](#sla-on-the-ticket) |
 | Customer satisfaction <Badge type="tip" text="Pro" /> | The rating and comment once the requester has answered |
-| Merge <Badge type="warning" text="Enterprise" /> | Link a duplicate into this ticket — see [Merging duplicates](#merging-duplicates) |
 | Create article <Badge type="tip" text="Pro" /> | Start a knowledge base draft pre-filled from this ticket |
 
 **Menu custom fields** <Badge type="tip" text="Pro" /> take one of their options, or nothing.
@@ -198,8 +204,8 @@ the draft still has to be published by someone with the publishing capability �
 
 ### Merging duplicates <Badge type="warning" text="Enterprise" />
 
-Two tickets about the same thing become one. From the duplicate's sidebar, *Merge* opens the
-merge page: type in *Target* to search for the ticket to keep, then review the **preview** —
+Two tickets about the same thing become one. From the duplicate's *More* menu, in the ticket
+header, *Merge into another ticket…* opens the merge page: type in *Target* to search for the ticket to keep, then review the **preview** —
 what will be linked, and any conflict such as different requesters, different SLA states or
 different custom field values — and confirm. The merge page is
 `/local/moodeskpro/merge.php`.
