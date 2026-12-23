@@ -17,6 +17,47 @@ The public changelog starts at **2.34.0**. Earlier releases are not listed here.
 
 <!-- Add new releases directly below this line, newest first, with the same headings. -->
 
+## 3.5.0 — 2026-12-23
+
+### Changed
+
+- **The ticket list is a table.** One card holds the views, the filters and the tickets. Each
+  ticket is a row with its subject (and the ticket number, requester and department under it),
+  status, priority, assignee, SLA and last update; the SLA column sorts by urgency. Saved views
+  are tabs beside All, Mine, Unassigned and My departments. The filter bar is one line, with the
+  rarer filters and the date range under *More filters*. Under the title the list says how many
+  tickets it holds and, for agents, how many are past their SLA, and its footer shows which
+  tickets the page covers ("1 to 30 of 250"). On a phone each ticket is still a card.
+- **The ticket page has a new layout.** The link back to the list sits above the title, with the
+  status, priority, ticket number, requester and opening date on one line under it. Messages
+  show their author's picture or initials, and internal notes have a yellow background. Category
+  and department move to a *Details* card, where you change them with *Edit*. The reply box sits
+  under the conversation and stays at the bottom of the window, with Public Reply and Internal
+  Note as tabs, Attach on the left and a labelled *Send reply* button on the right.
+- **Send and set Pending.** Agents who can manage a ticket can send a public reply and set the
+  ticket to Pending in one click, when the ticket's current status allows it.
+- **A *More* menu in the ticket header** gathers occasional actions. Merge ticket
+  <Badge type="warning" text="Enterprise" /> moves there, as *Merge into another ticket…*, with the
+  same rules for who sees it.
+- **The dashboard has a new layout.** Charts are grouped in rows: tickets over time beside tickets
+  by status; SLA performance <Badge type="tip" text="Pro" /> beside tickets by department;
+  tickets by priority, ticket aging and top categories <Badge type="tip" text="Pro" /> together;
+  then agent workload <Badge type="tip" text="Pro" /> and recent activity. On wide screens the
+  summary cards sit four to a row.
+- **Reports have a new layout** <Badge type="tip" text="Pro" />. The page is now called
+  *Reports*, and the line under its title gives the date range and how many tickets were created
+  in it. Ticket volume is a column chart, one column a day, with the busiest day in its header.
+  Agent workload and department throughput sit side by side on wide screens.
+
+### Fixed
+
+- **The DeepL panel no longer disappears without explanation** <Badge type="tip" text="Pro" />.
+  With a DeepL key but no target language set (or only the article's own language), the
+  *Machine translation (DeepL)* panel used to vanish. Site administrators now see it with a
+  notice and a link to the *Translate into* setting.
+- **Browsers no longer translate the product name.** Automatic page translation in Chrome or Edge
+  now leaves "mooDesk" in the sidebar as it is.
+
 ## 3.4.0 — 2026-12-17
 
 ### Added
